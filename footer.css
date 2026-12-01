@@ -1,0 +1,282 @@
+body[class] .site-footer {
+  border-top: 1px solid rgba(255, 255, 255, .12) !important;
+  background: #000000 !important;
+  background-color: #000000 !important;
+  backdrop-filter: none !important;
+  color: #FFFFFF !important;
+  padding: 56px 0 20px !important;
+}
+
+body[class] .site-footer .brand,
+body[class] .site-footer .brand-logo-frame {
+  width: auto !important;
+  max-width: none !important;
+  overflow: visible !important;
+  aspect-ratio: auto !important;
+}
+
+body[class] .site-footer .brand-logo-frame {
+  display: flex !important;
+  align-items: center !important;
+  height: auto !important;
+}
+
+body[class] .site-footer img[src*="logo.png"] {
+  display: block !important;
+  height: 64px !important;
+  width: auto !important;
+  max-width: none !important;
+  object-fit: contain !important;
+  margin: 0 !important;
+}
+
+body[class] .site-footer > .container {
+  width: min(1160px, calc(100% - 56px)) !important;
+  max-width: 1160px !important;
+  margin: 0 auto !important;
+}
+
+body[class] .site-footer .footer-main {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, .65fr) minmax(0, 1.1fr) minmax(0, 1.2fr) !important;
+  gap: clamp(24px, 3vw, 40px) !important;
+  padding: 0 0 36px !important;
+  border: 0 !important;
+}
+
+body[class] .site-footer .footer-brand,
+body[class] .site-footer .footer-column {
+  min-width: 0 !important;
+}
+
+body[class] .site-footer .footer-brand > p {
+  max-width: 260px !important;
+  margin: 18px 0 0 !important;
+  color: rgba(255, 255, 255, .68) !important;
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+}
+
+body[class] .site-footer .footer-column {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 9px !important;
+}
+
+body[class] .site-footer .footer-column h3 {
+  margin: 4px 0 7px !important;
+  color: #FFFFFF !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: .08em !important;
+  text-transform: uppercase !important;
+}
+
+body[class] .site-footer .footer-column > a,
+body[class] .site-footer .footer-column > p {
+  margin: 0 !important;
+  color: rgba(255, 255, 255, .68) !important;
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+  overflow-wrap: anywhere;
+  transition: color .2s ease;
+}
+
+body[class] .site-footer .footer-column > a:hover {
+  color: #FF5500 !important;
+}
+
+body[class] .site-footer .footer-newsletter > p {
+  margin-bottom: 4px !important;
+}
+
+body[class] .site-footer .footer-newsletter-form {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 10px !important;
+  width: 100% !important;
+  margin: 4px 0 0 !important;
+}
+
+body[class] .site-footer .footer-newsletter-form input {
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 44px !important;
+  padding: 10px 12px !important;
+  border: 1px solid rgba(255, 255, 255, .2) !important;
+  border-radius: 8px !important;
+  background: #0B0B0F !important;
+  color: #FFFFFF !important;
+  font: inherit !important;
+  font-size: 13px !important;
+}
+
+body[class] .site-footer .footer-newsletter-form input::placeholder {
+  color: rgba(255, 255, 255, .55) !important;
+  opacity: 1;
+}
+
+body[class] .site-footer .footer-newsletter-form input:focus {
+  border-color: #FF5500 !important;
+  outline: 0;
+  box-shadow: 0 0 0 3px rgba(255, 85, 0, .2) !important;
+}
+
+body[class] .site-footer .footer-newsletter-form button {
+  width: max-content !important;
+  max-width: 100% !important;
+  min-height: 44px !important;
+  padding: 0 18px !important;
+  border: 1px solid #FF5500 !important;
+  border-radius: 999px !important;
+  background: #FF5500 !important;
+  color: #FFFFFF !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  text-transform: none !important;
+  cursor: pointer;
+  transition: transform .22s ease, background .22s ease, border-color .22s ease;
+}
+
+body[class] .site-footer .footer-newsletter-form button:hover,
+body[class] .site-footer .footer-newsletter-form button:focus-visible {
+  transform: translateY(-2px);
+  border-color: #FF6A1A !important;
+  background: #FF6A1A !important;
+}
+
+body[class] .site-footer .footer-newsletter-form button:focus-visible,
+body[class] .site-footer .footer-social-link:focus-visible {
+  outline: 2px solid #FF5500;
+  outline-offset: 3px;
+}
+
+body[class] .site-footer .footer-contact > a {
+  overflow-wrap: anywhere;
+}
+
+body[class] .site-footer .footer-social-links {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center !important;
+  gap: 9px !important;
+  margin-top: 8px !important;
+}
+
+body[class] .site-footer .footer-social-link {
+  width: 36px !important;
+  height: 36px !important;
+  display: grid !important;
+  flex: 0 0 36px !important;
+  place-items: center !important;
+  border: 1px solid rgba(255, 255, 255, .2) !important;
+  border-radius: 50% !important;
+  background: transparent !important;
+  color: rgba(255, 255, 255, .78) !important;
+  transition: color .2s ease, border-color .2s ease, background .2s ease;
+}
+
+body[class] .site-footer .footer-social-link:hover {
+  border-color: #FF5500 !important;
+  background: rgba(255, 85, 0, .12) !important;
+  color: #FF5500 !important;
+}
+
+body[class] .site-footer .footer-social-link svg {
+  width: 17px !important;
+  height: 17px !important;
+  fill: currentColor;
+}
+
+body[class] .site-footer .footer-bottom {
+  min-width: 0;
+  padding-top: 18px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 18px !important;
+  border-top: 1px solid rgba(255, 255, 255, .12) !important;
+  color: rgba(255, 255, 255, .56) !important;
+  font-size: 12px !important;
+  line-height: 1.5 !important;
+}
+
+body[class] .site-footer .footer-bottom span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 900px) {
+  body[class] .site-footer .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 30px !important;
+  }
+}
+
+@media (max-width: 680px) {
+  body[class] .site-footer {
+    padding: 40px 0 18px !important;
+  }
+
+  body[class] .site-footer > .container {
+    width: calc(100% - 40px) !important;
+  }
+
+  body[class] .site-footer .footer-main {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 28px !important;
+    padding-bottom: 28px !important;
+  }
+
+  body[class] .site-footer .footer-bottom {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[class] .site-footer .footer-newsletter-form button,
+  body[class] .site-footer .footer-column > a,
+  body[class] .site-footer .footer-social-link {
+    transition: none;
+  }
+}
+
+  body[class] .site-footer img[src*="logo.png"] {
+    height: 68px !important;
+    max-width: none !important;
+    overflow: visible !important;
+  }
+
+  body[class] .site-footer .brand,
+  body[class] .site-footer .brand-logo-frame {
+    max-height: none !important;
+    max-width: none !important;
+    overflow: visible !important;
+  }
+
+  body[class] .site-footer img[src*="logo.png"] {
+    height: 78px !important;
+    width: auto !important;
+    max-height: none !important;
+    max-width: none !important;
+    object-fit: contain !important;
+  }
+
+body[class] .site-footer .brand,
+body[class] .site-footer .brand-logo-frame {
+  overflow: visible !important;
+}
+
+body[class] .site-footer .brand-logo-frame > img.brand-logo {
+  height: 96px !important;
+  width: auto !important;
+  max-height: none !important;
+  max-width: none !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  transform: scale(1.45) !important;
+  transform-origin: left center !important;
+}

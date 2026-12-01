@@ -1,0 +1,15 @@
+{
+  "name": "Visioncore Technologies",
+  "short_name": "Visioncore",
+  "icons": [
+    {
+      "src": "/assets/logo.png",
+      "sizes": "1972x791",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "theme_color": "#000000",
+  "background_color": "#000000",
+  "display": "standalone"
+}

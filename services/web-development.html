@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Web development and digital platform services by Visioncore Technologies, including responsive business websites, landing pages, lead capture, and performance optimization.">
+  <title>Web Development &amp; Digital Platforms | Visioncore Technologies</title>
+  <link rel="canonical" href="https://www.visioncoretechnologies.co.zw/services/web-development" />
+  <link rel="icon" type="image/png" sizes="96x96" href="../favicon/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../favicon/web-app-manifest-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="../favicon/web-app-manifest-512x512.png">
+  <link rel="shortcut icon" href="../favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../favicon/apple-touch-icon.png">
+  <link rel="manifest" href="../favicon/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="../styles.min.css">
+  <link rel="stylesheet" href="../navigation.css">
+  <link rel="stylesheet" href="../services-page.min.css">
+  <style>
+    body.brand-service-page {
+      background: #0A0A0A;
+      color: #FFFFFF;
+    }
+    .brand-service-page .site-header {
+      background: rgba(10, 10, 10, 0.82);
+      border-bottom-color: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(14px);
+    }
+    body.brand-service-page .site-header .nav-links a.active {
+      height: 34px;
+      padding: 0 13px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px !important;
+      background: #FF5500 !important;
+      color: #FFFFFF !important;
+    }
+    body.brand-service-page .site-header .nav-links a.active:after {
+      display: none;
+    }
+    .brand-service-main {
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 78% 10%, rgba(255, 85, 0, 0.11), transparent 24rem),
+        linear-gradient(180deg, #0A0A0A 0%, #111111 100%);
+    }
+    .brand-service-hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      min-height: 430px;
+      padding: 0 0 72px !important;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      background: #0A0A0A;
+    }
+    .brand-service-hero > .container {
+      position: relative;
+      z-index: 2;
+      padding-top: 156px;
+    }
+    .brand-service-hero-visual {
+      position: absolute;
+      z-index: 0;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .brand-service-hero-visual::after {
+      position: absolute;
+      z-index: 1;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at 76% 38%, rgba(255, 85, 0, .16), transparent 42%),
+        linear-gradient(90deg, rgba(11, 11, 15, .94) 0%, rgba(11, 11, 15, .88) 43%, rgba(11, 11, 15, .58) 100%);
+      content: "";
+      pointer-events: none;
+    }
+    .brand-service-tech-scene {
+      position: absolute;
+      inset: 0;
+      display: block;
+      width: 100%;
+      height: 100%;
+      opacity: .58;
+      transform-origin: 50% 50%;
+    }
+    .brand-service-tech-scene--one {
+      animation: heroSceneFade 18s ease-in-out infinite, heroKenBurnsOne 18s ease-in-out infinite;
+    }
+    .brand-service-tech-scene--two {
+      opacity: 0;
+      animation: heroSceneFade 18s ease-in-out -9s infinite, heroKenBurnsTwo 18s ease-in-out -9s infinite;
+    }
+    @keyframes heroSceneFade {
+      0%, 40%, 100% { opacity: .58; }
+      50%, 90% { opacity: 0; }
+    }
+    @keyframes heroKenBurnsOne {
+      0%, 100% { transform: scale(1.05) translate3d(0, 0, 0); }
+      50% { transform: scale(1.12) translate3d(-.8%, .4%, 0); }
+    }
+    @keyframes heroKenBurnsTwo {
+      0%, 100% { transform: scale(1.08) translate3d(.7%, -.3%, 0); }
+      50% { transform: scale(1.15) translate3d(-.5%, .6%, 0); }
+    }
+    @media (max-width: 991px) {
+      .brand-service-hero > .container {
+        padding-top: 144px;
+      }
+    }
+    @media (max-width: 768px) {
+      .brand-service-hero > .container {
+        padding-top: 142px;
+      }
+      .brand-service-hero-visual::after {
+        background:
+          radial-gradient(ellipse at 78% 40%, rgba(255, 85, 0, .15), transparent 48%),
+          linear-gradient(90deg, rgba(11, 11, 15, .94) 0%, rgba(11, 11, 15, .88) 50%, rgba(11, 11, 15, .68) 100%);
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .brand-service-tech-scene--one,
+      .brand-service-tech-scene--two {
+        animation: none;
+        transform: none;
+      }
+      .brand-service-tech-scene--one { opacity: .58; }
+      .brand-service-tech-scene--two { opacity: .2; }
+    }
+    .brand-service-breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      margin: 0 0 18px;
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    .brand-service-breadcrumb a {
+      color: rgba(255, 255, 255, 0.55);
+      transition: color .2s ease;
+    }
+    .brand-service-breadcrumb a:hover {
+      color: #FFFFFF;
+    }
+    .brand-service-breadcrumb .breadcrumb-separator {
+      color: #FF5500;
+    }
+    .brand-service-breadcrumb [aria-current="page"] {
+      color: #FFFFFF;
+    }
+    .brand-service-hero h1 {
+      max-width: 760px;
+      margin: 0 0 16px;
+      color: #FFFFFF;
+      font-family: var(--font-head);
+      font-size: clamp(2rem, 3.6vw, 3rem);
+      line-height: 1.15;
+      letter-spacing: -0.035em;
+      overflow-wrap: break-word;
+    }
+    .brand-service-subtitle {
+      max-width: 680px;
+      margin: 0;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: clamp(14px, 1.6vw, 16px);
+      line-height: 1.75;
+    }
+    .brand-service-body {
+      padding: 84px 0;
+    }
+    .brand-service-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 65fr) minmax(280px, 35fr);
+      gap: 32px;
+      align-items: start;
+    }
+    .brand-service-icon {
+      width: 48px;
+      height: 48px;
+      margin-bottom: 24px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255, 85, 0, 0.28);
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(255, 85, 0, 0.16), rgba(255, 85, 0, 0.08));
+      color: #FF5500;
+    }
+    .brand-service-icon svg {
+      width: 20px;
+      height: 20px;
+    }
+    .brand-service-copy h2 {
+      margin: 0 0 14px;
+      color: #FFFFFF;
+      font-family: var(--font-head);
+      font-size: clamp(28px, 3vw, 38px);
+      line-height: 1.18;
+      letter-spacing: -0.03em;
+    }
+    .brand-service-copy > p {
+      max-width: 760px;
+      margin: 0 0 44px;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 15px;
+      line-height: 1.85;
+    }
+    .brand-service-checklist {
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      list-style: none;
+    }
+    .brand-service-checklist li {
+      min-height: 58px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.025);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .brand-service-checklist svg {
+      width: 18px;
+      height: 18px;
+      flex: 0 0 18px;
+      color: #FF5500;
+    }
+    .brand-service-sidebar {
+      position: relative;
+      align-self: center;
+      padding: 28px;
+      border: 1px solid rgba(10, 10, 10, 0.10);
+      border-radius: 16px;
+      background: #FFFFFF;
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.12);
+    }
+    .brand-service-sidebar h3 {
+      margin: 0 0 10px;
+      color: #0A0A0A;
+      font-family: var(--font-head);
+      font-size: 20px;
+      line-height: 1.3;
+    }
+    .brand-service-sidebar > p {
+      margin: 0 0 22px;
+      color: rgba(10, 10, 10, 0.72);
+      font-size: 13px;
+      line-height: 1.75;
+    }
+    .brand-service-side-button {
+      width: 100%;
+      height: 50px;
+      margin-bottom: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      transition: transform .22s ease, background .22s ease, border-color .22s ease;
+    }
+    .brand-service-side-button:hover {
+      transform: translateY(-2px);
+    }
+    .brand-service-side-primary {
+      border: 1px solid #FF5500;
+      background: #FF5500;
+      color: #FFFFFF;
+    }
+    .brand-service-side-primary:hover {
+      background: #FF6A1A;
+      border-color: #FF6A1A;
+    }
+    .brand-service-side-secondary {
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      background: rgba(255, 255, 255, 0.055);
+      color: #FFFFFF;
+    }
+    .brand-service-side-secondary:hover {
+      border-color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.09);
+    }
+    .brand-service-explore {
+      margin-top: 18px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(10, 10, 10, 0.12);
+    }
+    .brand-service-explore-label {
+      display: block;
+      margin-bottom: 10px;
+      color: rgba(10, 10, 10, 0.55);
+      font-size: 9px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+    .brand-service-explore a {
+      display: block;
+      padding: 7px 0;
+      color: #0A0A0A;
+      font-size: 12px;
+      line-height: 1.5;
+      transition: color .2s ease, transform .2s ease;
+    }
+    .brand-service-explore a:hover {
+      color: #FF5500;
+      transform: translateX(3px);
+    }
+    .brand-service-cta {
+      padding: 0 0 84px;
+    }
+    .brand-service-cta-inner {
+      min-height: 244px;
+      padding: 48px 52px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 38px;
+      border: 1px solid rgba(10, 10, 10, 0.10);
+      border-radius: 16px;
+      background: #FFFFFF;
+    }
+    .brand-service-cta-copy {
+      max-width: 680px;
+    }
+    .brand-service-cta h2 {
+      margin: 0 0 12px;
+      color: #0A0A0A;
+      font-family: var(--font-head);
+      font-size: clamp(30px, 3.3vw, 44px);
+      line-height: 1.12;
+      letter-spacing: -0.035em;
+    }
+    .brand-service-cta p {
+      max-width: 620px;
+      margin: 0;
+      color: rgba(10, 10, 10, 0.72);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    .brand-service-cta-actions {
+      display: flex;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .brand-service-cta-button {
+      height: 50px;
+      padding: 0 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      white-space: nowrap;
+      transition: transform .22s ease, background .22s ease, border-color .22s ease;
+    }
+    .brand-service-cta-button:hover {
+      transform: translateY(-2px);
+    }
+    .brand-service-cta-primary {
+      border: 1px solid #FF5500;
+      background: #FF5500;
+      color: #FFFFFF;
+    }
+    .brand-service-cta-primary:hover {
+      background: #FF6A1A;
+      border-color: #FF6A1A;
+    }
+    .brand-service-cta-secondary {
+      border: 1px solid rgba(10, 10, 10, 0.22);
+      background: #FFFFFF;
+      color: #0A0A0A;
+    }
+    .brand-service-cta-secondary:hover {
+      border-color: #0A0A0A;
+      background: rgba(10, 10, 10, 0.06);
+    }
+    @media (max-width: 991px) {
+      .brand-service-layout {
+        grid-template-columns: minmax(0, 1fr);
+        align-items: start;
+        gap: 0;
+      }
+      .brand-service-sidebar {
+        position: relative;
+        top: auto;
+        align-self: start;
+        width: 100%;
+        margin-top: 2rem;
+      }
+      .brand-service-cta-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+    @media (max-width: 760px) {
+      .brand-service-page .site-header {
+        background: rgba(10, 10, 10, 0.94);
+      }
+      .brand-service-page .nav-links a.active {
+        height: 48px;
+        padding: 10px 4px;
+        justify-content: flex-start;
+        border-radius: 0;
+        background: transparent !important;
+        color: #FF5500 !important;
+      }
+      .brand-service-page .nav-links a.active:after {
+        display: block;
+      }
+      body.brand-service-page main > section.brand-service-hero:not(.hero):not(.home-services):not(.about-page-hero):not(.services-page-hero):not(.careers-hero):not(.contact-section) {
+        min-height: 0;
+        padding: 0 0 52px !important;
+      }
+      .brand-service-breadcrumb {
+        row-gap: 6px;
+      }
+      .brand-service-breadcrumb [aria-current="page"] {
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+      .brand-service-hero h1 {
+        max-width: 20ch;
+        font-size: clamp(1.9rem, 8vw, 2.5rem);
+        line-height: 1.15;
+      }
+      .brand-service-subtitle {
+        font-size: clamp(14px, 3.8vw, 16px);
+      }
+      .brand-service-body {
+        padding: 48px 0 60px;
+      }
+      .brand-service-checklist {
+        grid-template-columns: 1fr;
+      }
+      .brand-service-checklist li {
+        min-height: 60px;
+        padding: 16px;
+      }
+      .brand-service-sidebar {
+        padding: 24px;
+      }
+      .brand-service-cta {
+        padding-bottom: 60px;
+      }
+      .brand-service-cta-inner {
+        min-height: 0;
+        padding: 36px 24px;
+      }
+      .brand-service-cta-actions {
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .brand-service-cta-button {
+        width: 100%;
+      }
+      .brand-service-cta-button:last-child {
+        margin-bottom: 24px;
+      }
+      .brand-service-page .site-footer {
+        padding-bottom: 76px;
+      }
+    }
+    @media (max-width: 639px) {
+      .brand-service-checklist {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+      }
+    }
+    @media (max-width: 767px) {
+      .brand-service-page .nav-links a.active {
+        width: fit-content;
+        min-height: 40px;
+        height: 40px;
+        padding: 8px 14px;
+        align-self: flex-start;
+        border: 0 !important;
+        border-radius: 999px !important;
+        background: #FF5500 !important;
+        color: #FFFFFF !important;
+      }
+      .brand-service-page .nav-links a.active:after {
+        display: none !important;
+      }
+      .brand-service-cta-actions {
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .brand-service-cta-button {
+        width: 100%;
+      }
+    }
+    @media (min-width: 768px) and (max-width: 991px) {
+      body.brand-service-page .site-header .nav-links a.active {
+        width: fit-content;
+        min-height: 40px;
+        height: 40px;
+        padding: 8px 14px !important;
+        align-self: flex-start;
+        border: 0 !important;
+        border-radius: 999px !important;
+        background: #FF5500 !important;
+        color: #FFFFFF !important;
+      }
+      body.brand-service-page .site-header .nav-links a.active:after {
+        display: none !important;
+      }
+    }
+    @media (max-width: 767px) {
+      .brand-service-main {
+        max-width: 100%;
+        overflow-x: clip;
+      }
+      .brand-service-page {
+        overflow-x: clip;
+      }
+    }
+    @media (max-width: 768px) {
+      body.brand-service-page main > section.brand-service-hero:not(.hero):not(.home-services):not(.about-page-hero):not(.services-page-hero):not(.careers-hero):not(.contact-section) {
+        padding: 0 0 52px !important;
+      }
+    }
+    @media (max-width: 767px) {
+      body.brand-service-page.whatsapp-obscured .whatsapp-float {
+        visibility: hidden;
+        pointer-events: none;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="../footer.css">
+</head>
+<body class="brand-service-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="../index.html#top" aria-label="Visioncore Technologies home">
+        <span class="brand-logo-frame" aria-hidden="true"><img class="brand-logo" src="../assets/logo.png" alt=""></span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="../index.html">Home</a>
+        <div class="nav-service-menu">
+          <button class="nav-service-toggle active" type="button" aria-current="page" aria-expanded="false" aria-controls="services-submenu">Services<svg class="nav-service-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 6 4.5 4 4.5-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></button>
+          <div class="nav-service-submenu" id="services-submenu" aria-hidden="true">
+            <a href="brand-identity.html" tabindex="-1">Creative Strategy &amp; Brand Identity</a>
+            <a href="web-development.html" tabindex="-1">Web Development &amp; Digital Platforms</a>
+            <a href="custom-software.html" tabindex="-1">Custom Software &amp; Mobile Engineering</a>
+            <a href="cloud-infrastructure.html" tabindex="-1">Cloud, Hosting &amp; Infrastructure</a>
+            <a href="seo-digital-marketing.html" tabindex="-1">SEO, Digital Marketing &amp; Growth Systems</a>
+            <a href="it-consulting.html" tabindex="-1">IT Consulting &amp; Digital Advisory</a>
+            
+          </div>
+        </div>
+        <a href="../about.html">About</a><a href="../clientele.html">Clientele</a><a href="../careers.html">Careers</a><a href="../contact.html">Contact</a>
+        <a href="https://whatsapp.com/channel/0029Vb8YTmODOQIXapFgpk0R" class="btn-whatsapp-channel" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.4-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18s-8.8-2.8-12.5 2.8-14.3 18.2-17.5 21.9-6.5 4.2-12 1.4c-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+          JOIN OUR CHANNEL
+        </a>
+      </div>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    </nav>
+  </header>
+
+  <main class="brand-service-main" id="main">
+    <section class="brand-service-hero" data-nav-theme="dark" aria-labelledby="web-development-title">
+      <div class="container">
+        <h1 id="web-development-title">Web Development &amp; Digital Platforms</h1>
+        <p class="brand-service-subtitle">        Fast, responsive websites engineered to turn visitors into real inquiries, helping you Build, Digitize and Grow.</p>
+      </div>
+      <div class="brand-service-hero-visual" aria-hidden="true">
+        <svg class="brand-service-tech-scene brand-service-tech-scene--one" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+          <defs>
+            <linearGradient id="hero-board-base" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#16171D"/>
+              <stop offset=".55" stop-color="#090A0E"/>
+              <stop offset="1" stop-color="#1A1110"/>
+            </linearGradient>
+            <pattern id="hero-board-grid" width="72" height="72" patternUnits="userSpaceOnUse">
+              <path d="M72 0H0V72" fill="none" stroke="#FFFFFF" stroke-opacity=".055" stroke-width="1"/>
+              <circle cx="0" cy="0" r="2" fill="#FF5500" fill-opacity=".26"/>
+            </pattern>
+          </defs>
+          <rect width="1600" height="900" fill="url(#hero-board-base)"/>
+          <rect width="1600" height="900" fill="url(#hero-board-grid)"/>
+          <g fill="none" stroke="#8A8D98" stroke-opacity=".34" stroke-width="3">
+            <path d="M735 96h160v108h142v-68h138v160h130"/>
+            <path d="M780 178h90v122h194v98h280"/>
+            <path d="M910 0v135h120v93h80v112h172"/>
+            <path d="M770 755h180V620h130V514h143v96h162"/>
+            <path d="M1000 900V774h128v-96h196V570h90"/>
+            <path d="M1370 120v120h-84v106h164"/>
+          </g>
+          <g fill="none" stroke="#FF5500" stroke-opacity=".7" stroke-width="3">
+            <path d="M1010 204h112v-68h128"/>
+            <path d="M950 755V652h142v-82h132"/>
+            <path d="M1398 120v-56h118"/>
+          </g>
+          <g fill="#FF5500">
+            <circle cx="1250" cy="136" r="5"/><circle cx="1224" cy="570" r="5"/>
+            <circle cx="1516" cy="64" r="5"/><circle cx="1092" cy="652" r="5"/>
+          </g>
+          <g transform="translate(1135 320)">
+            <rect width="330" height="250" rx="18" fill="#111217" stroke="#FFFFFF" stroke-opacity=".24" stroke-width="3"/>
+            <rect x="22" y="22" width="286" height="206" rx="10" fill="#0A0B0F" stroke="#FF5500" stroke-opacity=".46" stroke-width="2"/>
+            <path d="M52 76h56v-26h54v56h-48v52h82v-32h63v58h-75v-26h-76v44H52" fill="none" stroke="#777B87" stroke-opacity=".72" stroke-width="5"/>
+            <circle cx="162" cy="103" r="24" fill="#FF5500" fill-opacity=".18" stroke="#FF5500" stroke-opacity=".7" stroke-width="3"/>
+            <path d="M42 248v40m65-40v55m65-55v38m65-38v57m65-57v42" stroke="#8A8D98" stroke-opacity=".46" stroke-width="5"/>
+          </g>
+          <g fill="#FFFFFF" fill-opacity=".1">
+            <rect x="850" y="365" width="150" height="12" rx="6"/><rect x="850" y="392" width="92" height="8" rx="4"/>
+            <rect x="786" y="468" width="220" height="10" rx="5"/><rect x="786" y="492" width="132" height="8" rx="4"/>
+          </g>
+        </svg>
+        <svg class="brand-service-tech-scene brand-service-tech-scene--two" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+          <defs>
+            <linearGradient id="hero-server-base" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#0A0B0F"/>
+              <stop offset=".58" stop-color="#17181D"/>
+              <stop offset="1" stop-color="#24110D"/>
+            </linearGradient>
+            <pattern id="hero-server-lines" width="96" height="96" patternUnits="userSpaceOnUse">
+              <path d="M0 24h96M0 72h96M24 0v96M72 0v96" fill="none" stroke="#FFFFFF" stroke-opacity=".045" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="1600" height="900" fill="url(#hero-server-base)"/>
+          <rect width="1600" height="900" fill="url(#hero-server-lines)"/>
+          <g fill="none" stroke="#777B87" stroke-opacity=".36" stroke-width="3">
+            <path d="M760 148h210v122h108v-70h180v142h200"/>
+            <path d="M820 310h160v92h118v104h196v-80h156"/>
+            <path d="M720 700h215V574h150v104h204v-88h154"/>
+            <path d="M970 0v136h142v85h118v74h190"/>
+            <path d="M1100 900V782h105v-76h178V584h160"/>
+          </g>
+          <g fill="none" stroke="#FF5500" stroke-opacity=".65" stroke-width="3">
+            <path d="M970 148h118v-64h146"/>
+            <path d="M935 700V610h148v-86h174"/>
+            <path d="M1380 782h114v-86h124"/>
+          </g>
+          <g transform="translate(1120 200)">
+            <rect x="0" y="0" width="350" height="500" rx="18" fill="#0C0D11" stroke="#FFFFFF" stroke-opacity=".26" stroke-width="3"/>
+            <rect x="22" y="28" width="306" height="128" rx="10" fill="#17191F" stroke="#FF5500" stroke-opacity=".5" stroke-width="2"/>
+            <rect x="22" y="184" width="306" height="128" rx="10" fill="#14161B" stroke="#FFFFFF" stroke-opacity=".2" stroke-width="2"/>
+            <rect x="22" y="340" width="306" height="128" rx="10" fill="#17191F" stroke="#FFFFFF" stroke-opacity=".2" stroke-width="2"/>
+            <g fill="#242730">
+              <rect x="46" y="56" width="160" height="12" rx="6"/><rect x="46" y="83" width="224" height="8" rx="4"/>
+              <rect x="46" y="212" width="206" height="12" rx="6"/><rect x="46" y="239" width="170" height="8" rx="4"/>
+              <rect x="46" y="368" width="180" height="12" rx="6"/><rect x="46" y="395" width="230" height="8" rx="4"/>
+            </g>
+            <g fill="#FF5500">
+              <circle cx="288" cy="64" r="8"/><circle cx="288" cy="220" r="6"/><circle cx="288" cy="376" r="6"/>
+            </g>
+            <g stroke="#FFFFFF" stroke-opacity=".26" stroke-width="4">
+              <path d="M45 124h48m10 0h48m10 0h48m10 0h48"/>
+              <path d="M45 280h48m10 0h48m10 0h48m10 0h48"/>
+              <path d="M45 436h48m10 0h48m10 0h48m10 0h48"/>
+            </g>
+          </g>
+          <g fill="#FF5500" fill-opacity=".78">
+            <circle cx="1088" cy="84" r="4"/><circle cx="1515" cy="696" r="5"/>
+            <circle cx="1083" cy="610" r="4"/><circle cx="1494" cy="782" r="4"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="brand-service-body" data-nav-theme="dark" aria-label="Web development service details">
+      <div class="container brand-service-layout">
+        <div class="brand-service-copy">
+          <div class="brand-service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#FF5500" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 4 9 15 15 0 0 1-4 9 15 15 0 0 1-4-9 15 15 0 0 1 4-9Z"/></svg></div>
+          <h2>What we deliver</h2>
+          <p>We design and build modern websites and digital platforms tailored to how your customers browse and buy. Every site is engineered for speed, mobile responsiveness, clear messaging, and direct lead capture so visitors can easily understand your offer and reach out.</p>
+          <h2>Included capabilities</h2>
+          <ul class="brand-service-checklist">
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="#FF5500" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l4 4 10-10"/></svg>Custom responsive web design</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="#FF5500" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l4 4 10-10"/></svg>Business and corporate websites</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="#FF5500" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l4 4 10-10"/></svg>Service and landing pages</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="#FF5500" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l4 4 10-10"/></svg>Lead capture and inquiry forms</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="#FF5500" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l4 4 10-10"/></svg>WhatsApp and chat integrations</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="#FF5500" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l4 4 10-10"/></svg>Performance and speed optimization</li>
+          </ul>
+        </div>
+        <aside class="brand-service-sidebar" aria-labelledby="discuss-web-development-title">
+          <h3 id="discuss-web-development-title">Discuss this service</h3>
+          <p>          Share what your website needs to achieve, whether launching from scratch or upgrading an existing site, and we will send a clear quote.</p>
+          <a class="brand-service-side-button brand-service-side-primary" href="../contact.html">Book a Consultation</a>
+          <div class="brand-service-explore">
+            <span class="brand-service-explore-label">Also explore</span>
+            <a href="brand-identity.html">Creative Strategy &amp; Brand Identity</a>
+            <a href="custom-software.html">Custom Software &amp; Mobile Engineering</a>
+            <a href="seo-digital-marketing.html">SEO, Digital Marketing &amp; Growth Systems</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="brand-service-cta" data-nav-theme="dark" aria-labelledby="web-development-cta-title">
+      <div class="container brand-service-cta-inner">
+        <div class="brand-service-cta-copy">
+          <h2 id="web-development-cta-title">Ready to turn your website into a growth engine?</h2>
+          <p>Request a quote for a new build or redesign and get a clear scope, timeline, and pricing breakdown.</p>
+        </div>
+        <div class="brand-service-cta-actions">
+          <a class="brand-service-cta-button brand-service-cta-primary" href="../contact.html">Request a Quote</a>
+          <a class="brand-service-cta-button brand-service-cta-secondary" href="https://wa.me/263790551105" target="_blank" rel="noopener noreferrer">Book a Consultation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main master-footer-main">
+        <div class="footer-brand">
+          <a class="brand brand-footer" href="../index.html#top" aria-label="Visioncore Technologies home"><span class="brand-logo-frame" aria-hidden="true"><img class="brand-logo brand-logo-white" src="../assets/logo.png" alt="" loading="lazy" decoding="async"></span></a>
+          <p>Digital Transformation and Technology Solutions Provider</p>
+        </div>
+        <div class="footer-column">
+          <h3>Explore</h3>
+          <a href="../index.html#top">Home</a><a href="../services.html">Services</a><a href="../about.html">About</a><a href="../clientele.html">Clientele</a><a href="../careers.html">Careers</a><a href="../contact.html">Contact</a>
+        </div>
+        <div class="footer-column footer-newsletter">
+          <h3>Stay connected</h3>
+          <p>Subscribe for occasional updates from Visioncore.</p>
+          <form class="footer-newsletter-form" action="mailto:info@visioncoretechnologies.co.zw" method="post" enctype="text/plain">
+            <label class="visually-hidden" for="footer-newsletter-email">Email address</label>
+            <input id="footer-newsletter-email" name="email" type="email" autocomplete="email" placeholder="Your email address" required>
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+        <div class="footer-column footer-contact">
+          <h3>Let&apos;s connect</h3>
+          <a href="mailto:info@visioncoretechnologies.co.zw">info@visioncoretechnologies.co.zw</a>
+          <a href="tel:+263790551105">+263 79 055 1105</a>
+          <p>Harare, Zimbabwe</p>
+          <nav class="footer-social-links" aria-label="Social media links">
+            <a class="footer-social-link footer-social-facebook" href="https://facebook.com/Visioncoretechnologies" target="_blank" rel="noopener noreferrer" aria-label="Visioncore on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.019 4.388 11.016 10.125 11.927v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.49 0-1.956.93-1.956 1.886v2.268h3.328l-.532 3.49h-2.796V24C19.612 23.089 24 18.092 24 12.073Z"/></svg></a>
+            <a class="footer-social-link footer-social-instagram" href="https://www.instagram.com/visioncore_technologies" target="_blank" rel="noopener noreferrer" aria-label="Visioncore on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.7" cy="6.5" r="1.1"/></svg></a>
+            <a class="footer-social-link footer-social-linkedin" href="https://www.linkedin.com/company/visioncore-technologies" target="_blank" rel="noopener noreferrer" aria-label="Visioncore on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.45H4.97V9.02h2.96v9.43ZM6.45 7.73a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44Zm12 10.72h-2.96v-4.59c0-1.09-.02-2.49-1.52-2.49-1.52 0-1.75 1.19-1.75 2.41v4.67H9.26V9.02h2.84v1.29h.04c.4-.74 1.36-1.52 2.8-1.52 2.99 0 3.54 1.97 3.54 4.53v5.13Z"/></svg></a>
+            <a class="footer-social-link footer-social-tiktok" href="#" target="_blank" rel="noopener noreferrer" aria-label="Visioncore on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.32V2h-3.48v13.67a2.9 2.9 0 0 1-2.9 2.74 2.9 2.9 0 1 1 2.9-2.9c0 .22-.03.44-.08.65v-3.54a6.4 6.4 0 1 0 3.56 5.74V9.42a8.25 8.25 0 0 0 4.82 1.55V7.5c-.36 0-.72-.04-1.05-.11Z"/></svg></a>
+          </nav>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 Visioncore Technologies. All rights reserved.</span><span class="footer-position">Digital Transformation and Technology Solutions</span></div>
+    </div>
+  </footer>
+  <a class="whatsapp-float" href="https://wa.me/263790551105" target="_blank" rel="noopener noreferrer" aria-label="Chat with Visioncore Technologies on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.2a12.2 12.2 0 0 0-10.4 18.6L4 28l6.4-1.6A12.3 12.3 0 1 0 16 3.2Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M11.4 9.2c-.35-.78-.72-.8-1.05-.81h-.9c-.31 0-.81.12-1.23.58-.43.46-1.62 1.58-1.62 3.85s1.66 4.46 1.89 4.77c.24.31 3.2 5.12 7.9 6.97 3.91 1.53 4.71 1.22 5.56 1.14.85-.08 2.74-1.12 3.12-2.2.39-1.08.39-2 .27-2.2-.12-.19-.43-.31-.89-.54-.47-.23-2.74-1.35-3.16-1.5-.43-.16-.74-.23-1.05.23-.31.46-1.2 1.5-1.47 1.81-.27.31-.03.71.2.94.2.2.46.54.69.81.23.27.31.46.46.77.16.31.08.58-.04.81-.11.23-1.02 2.52-1.38 3.43Z" fill="currentColor" transform="translate(3 -1) scale(.8)"/></svg></a>
+  <script>
+    const whatsappButton = document.querySelector(".whatsapp-float");
+    if (whatsappButton) {
+      const pageActions = document.querySelectorAll(".brand-service-cta-actions a, .site-footer a, .site-footer button, .site-footer input");
+      const updateWhatsAppVisibility = () => {
+        const floatingBounds = whatsappButton.getBoundingClientRect();
+        const overlaps = [...pageActions].some(element => {
+          const bounds = element.getBoundingClientRect();
+          return bounds.width > 0 && bounds.height > 0 &&
+            bounds.left < floatingBounds.right && bounds.right > floatingBounds.left &&
+            bounds.top < floatingBounds.bottom && bounds.bottom > floatingBounds.top;
+        });
+        document.body.classList.toggle("whatsapp-obscured", overlaps);
+      };
+      let visibilityFrame = 0;
+      const scheduleVisibilityCheck = () => {
+        if (visibilityFrame) return;
+        visibilityFrame = window.requestAnimationFrame(() => {
+          visibilityFrame = 0;
+          updateWhatsAppVisibility();
+        });
+      };
+      window.addEventListener("scroll", scheduleVisibilityCheck, { passive: true });
+      window.addEventListener("resize", scheduleVisibilityCheck);
+      updateWhatsAppVisibility();
+    }
+  </script>
+  <script src="../script.min.js" defer></script>
+  <script src="../navigation.js" defer></script>
+</body>
+</html>

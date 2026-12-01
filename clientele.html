@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Visioncore supports individuals with ideas, startups, growing businesses, and established organizations with practical digital transformation and technology solutions.">
+  <title>Our Clientele &amp; Partners | Visioncore Technologies</title>
+  <link rel="canonical" href="https://www.visioncoretechnologies.co.zw/clientele" />
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon/web-app-manifest-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="favicon/web-app-manifest-512x512.png">
+  <link rel="shortcut icon" href="favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+  <link rel="manifest" href="favicon/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="styles.min.css">
+  <link rel="stylesheet" href="navigation.css">
+  <link rel="stylesheet" href="about-page.min.css">
+  <style>
+    .clientele-page {
+      background: #0A0A0A;
+      color: #FFFFFF;
+      overflow-x: clip;
+    }
+    .clientele-page .site-header {
+      background: rgba(10, 10, 10, .82);
+      border-bottom-color: rgba(255, 255, 255, .08);
+      backdrop-filter: blur(14px);
+    }
+    .clientele-page .nav-links a.active,
+    .clientele-page .nav-links a:hover {
+      color: #FF5500;
+    }
+    body.clientele-page .site-header .nav-links a.active {
+      height: 34px;
+      padding: 0 13px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px !important;
+      background: #FF5500 !important;
+      color: #FFFFFF !important;
+    }
+    body.clientele-page .site-header .nav-links a.active::after {
+      display: none;
+    }
+    .clientele-main {
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 78% 12%, rgba(255, 85, 0, .09), transparent 23rem),
+        linear-gradient(180deg, #0A0A0A 0%, #111111 100%);
+    }
+    .clientele-hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      min-height: 430px;
+      padding: 0 0 72px;
+      border-bottom: 1px solid rgba(255, 255, 255, .07);
+      background: #0A0A0A;
+    }
+    body.clientele-page main#main > section.clientele-hero {
+      padding-top: 0 !important;
+    }
+    .clientele-hero-layout {
+      position: relative;
+      z-index: 2;
+      display: block;
+      padding-top: 156px;
+    }
+    .clientele-hero-visual {
+      position: absolute;
+      z-index: 0;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .clientele-hero-visual::after {
+      position: absolute;
+      z-index: 1;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at 76% 38%, rgba(255, 85, 0, .16), transparent 42%),
+        linear-gradient(90deg, rgba(11, 11, 15, .94) 0%, rgba(11, 11, 15, .88) 43%, rgba(11, 11, 15, .58) 100%);
+      content: "";
+      pointer-events: none;
+    }
+    .clientele-tech-scene {
+      position: absolute;
+      inset: 0;
+      display: block;
+      width: 100%;
+      height: 100%;
+      opacity: .58;
+      transform-origin: 50% 50%;
+    }
+    .clientele-tech-scene--one {
+      animation: heroSceneFade 18s ease-in-out infinite, heroKenBurnsOne 18s ease-in-out infinite;
+    }
+    .clientele-tech-scene--two {
+      opacity: 0;
+      animation: heroSceneFade 18s ease-in-out -9s infinite, heroKenBurnsTwo 18s ease-in-out -9s infinite;
+    }
+    @keyframes heroSceneFade {
+      0%, 40%, 100% { opacity: .58; }
+      50%, 90% { opacity: 0; }
+    }
+    @keyframes heroKenBurnsOne {
+      0%, 100% { transform: scale(1.05) translate3d(0, 0, 0); }
+      50% { transform: scale(1.12) translate3d(-.8%, .4%, 0); }
+    }
+    @keyframes heroKenBurnsTwo {
+      0%, 100% { transform: scale(1.08) translate3d(.7%, -.3%, 0); }
+      50% { transform: scale(1.15) translate3d(-.5%, .6%, 0); }
+    }
+    .clientele-hero-copy {
+      max-width: 900px;
+    }
+    .clientele-eyebrow {
+      margin: 0 0 14px;
+      color: #FF5500;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+    }
+    .clientele-hero h1 {
+      max-width: 900px;
+      margin: 0 0 20px;
+      color: #FFFFFF;
+      font-family: var(--font-head);
+      font-size: clamp(2.1rem, 3.8vw, 3.25rem);
+      line-height: 1.14;
+      letter-spacing: -.035em;
+    }
+    .clientele-hero-copy > p:last-child {
+      max-width: 850px;
+      margin: 0;
+      color: rgba(255, 255, 255, .72);
+      font-size: 16px;
+      line-height: 1.8;
+    }
+    .clientele-stages-section {
+      padding: 72px 0 84px;
+    }
+    .clientele-stage-list {
+      max-width: 1000px;
+    }
+    .clientele-stage {
+      display: grid;
+      grid-template-columns: 72px minmax(0, 1fr);
+      gap: 24px;
+      padding: 26px 0;
+      border-top: 1px solid rgba(255, 255, 255, .14);
+    }
+    .clientele-stage:last-child {
+      border-bottom: 1px solid rgba(255, 255, 255, .14);
+    }
+    .clientele-stage-number {
+      padding-top: 1px;
+      color: #FF5500;
+      font-family: var(--font-head);
+      font-size: 25px;
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -.04em;
+    }
+    .clientele-stage h2 {
+      margin: 0;
+      color: #FFFFFF;
+      font-family: var(--font-head);
+      font-size: clamp(18px, 2vw, 22px);
+      font-weight: 700;
+      line-height: 1.35;
+      letter-spacing: -.025em;
+    }
+    .clientele-stage p {
+      max-width: 810px;
+      margin: 10px 0 0;
+      color: rgba(255, 255, 255, .72);
+      font-size: 14px;
+      line-height: 1.8;
+    }
+    .clientele-cta {
+      padding: 0 0 84px;
+    }
+    .clientele-cta-inner {
+      position: relative;
+      overflow: hidden;
+      min-height: 244px;
+      padding: 48px 52px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 38px;
+      border: 1px solid rgba(10, 10, 10, .10);
+      border-radius: 16px;
+      background: #FFFFFF;
+    }
+    .clientele-cta-copy {
+      max-width: 680px;
+    }
+    .clientele-cta h2 {
+      margin: 0 0 12px;
+      color: #0A0A0A;
+      font-family: var(--font-head);
+      font-size: clamp(30px, 3.3vw, 44px);
+      line-height: 1.12;
+      letter-spacing: -.035em;
+    }
+    .clientele-cta p {
+      max-width: 620px;
+      margin: 0;
+      color: rgba(10, 10, 10, .72);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    .clientele-cta-actions {
+      display: flex;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .clientele-button {
+      height: 50px;
+      padding: 0 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      white-space: nowrap;
+      transition: transform .22s ease, background .22s ease, border-color .22s ease;
+    }
+    .clientele-button:hover {
+      transform: translateY(-2px);
+    }
+    .clientele-button-primary {
+      border: 1px solid #FF5500;
+      background: #FF5500;
+      color: #FFFFFF;
+    }
+    .clientele-button-primary:hover {
+      background: #FF6A1A;
+      border-color: #FF6A1A;
+    }
+    .clientele-button-secondary {
+      border: 1px solid rgba(10, 10, 10, .22);
+      background: #FFFFFF;
+      color: #0A0A0A;
+    }
+    .clientele-button-secondary:hover {
+      border-color: #0A0A0A;
+      background: rgba(10, 10, 10, .06);
+    }
+    @media (max-width: 980px) {
+      .clientele-hero-layout {
+        padding-top: 144px;
+      }
+      .clientele-cta-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+    @media (max-width: 760px) {
+      .clientele-page .site-header {
+        background: rgba(10, 10, 10, .94);
+      }
+      .clientele-hero {
+        min-height: 0;
+        padding-bottom: 52px;
+      }
+      .clientele-hero-layout {
+        padding-top: 142px;
+      }
+      .clientele-hero h1 {
+        font-size: clamp(2rem, 8.5vw, 2.8rem);
+      }
+      .clientele-hero-copy > p:last-child {
+        font-size: 15px;
+      }
+      .clientele-stages-section {
+        padding: 54px 0 60px;
+      }
+      .clientele-stage {
+        grid-template-columns: 48px minmax(0, 1fr);
+        gap: 14px;
+        padding: 22px 0;
+      }
+      .clientele-stage-number {
+        font-size: 21px;
+      }
+      .clientele-stage h2 {
+        font-size: 18px;
+      }
+      .clientele-stage p {
+        font-size: 13px;
+      }
+      .clientele-cta {
+        padding-bottom: 60px;
+      }
+      .clientele-cta-inner {
+        min-height: 0;
+        padding: 36px 24px;
+      }
+      .clientele-cta-actions {
+        width: 100%;
+        flex-direction: column;
+      }
+      .clientele-button {
+        width: 100%;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .clientele-tech-scene--one,
+      .clientele-tech-scene--two {
+        animation: none;
+        transform: none;
+      }
+      .clientele-tech-scene--one { opacity: .58; }
+      .clientele-tech-scene--two { opacity: .2; }
+      .clientele-button {
+        transition: none;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body class="about-page clientele-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top"><nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="index.html" aria-label="Visioncore Technologies home"><span class="brand-logo-frame" aria-hidden="true"><img class="brand-logo" src="assets/logo.png" alt=""></span></a>
+    <div class="nav-links" id="nav-links"><a href="index.html">Home</a><div class="nav-service-menu"><button class="nav-service-toggle" type="button" aria-expanded="false" aria-controls="services-submenu">Services<svg class="nav-service-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 6 4.5 4 4.5-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></button><div class="nav-service-submenu" id="services-submenu" aria-hidden="true"><a href="services/brand-identity.html" tabindex="-1">Creative Strategy &amp; Brand Identity</a><a href="services/web-development.html" tabindex="-1">Web Development &amp; Digital Platforms</a><a href="services/custom-software.html" tabindex="-1">Custom Software &amp; Mobile Engineering</a><a href="services/cloud-infrastructure.html" tabindex="-1">Cloud, Hosting &amp; Infrastructure</a><a href="services/seo-digital-marketing.html" tabindex="-1">SEO, Digital Marketing &amp; Growth Systems</a><a href="services/it-consulting.html" tabindex="-1">IT Consulting &amp; Digital Advisory</a></div></div><a href="about.html">About</a><a href="clientele.html" class="active" aria-current="page">Clientele</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a>
+        <a href="https://whatsapp.com/channel/0029Vb8YTmODOQIXapFgpk0R" class="btn-whatsapp-channel" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.4-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18s-8.8-2.8-12.5 2.8-14.3 18.2-17.5 21.9-6.5 4.2-12 1.4c-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+          JOIN OUR CHANNEL
+        </a>
+    </div>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+  </nav></header>
+  <main class="clientele-main" id="main">
+    <section class="clientele-hero" data-nav-theme="dark" aria-labelledby="clientele-title">
+      <div class="container clientele-hero-layout">
+        <div class="clientele-hero-copy">
+          <p class="clientele-eyebrow">OUR CLIENTELE</p>
+          <h1 id="clientele-title">Built for Ambitious Ideas and Businesses at Every Stage.</h1>
+          <p>Visioncore partners with individuals turning a raw concept into a real venture as well as startups, growing enterprises, and established organizations seeking practical digital transformation and reliable technology execution.</p>
+        </div>
+      </div>
+      <div class="clientele-hero-visual" aria-hidden="true">
+        <svg class="clientele-tech-scene clientele-tech-scene--one" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+          <defs>
+            <linearGradient id="hero-board-base" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#16171D"/>
+              <stop offset=".55" stop-color="#090A0E"/>
+              <stop offset="1" stop-color="#1A1110"/>
+            </linearGradient>
+            <pattern id="hero-board-grid" width="72" height="72" patternUnits="userSpaceOnUse">
+              <path d="M72 0H0V72" fill="none" stroke="#FFFFFF" stroke-opacity=".055" stroke-width="1"/>
+              <circle cx="0" cy="0" r="2" fill="#FF5500" fill-opacity=".26"/>
+            </pattern>
+          </defs>
+          <rect width="1600" height="900" fill="url(#hero-board-base)"/>
+          <rect width="1600" height="900" fill="url(#hero-board-grid)"/>
+          <g fill="none" stroke="#8A8D98" stroke-opacity=".34" stroke-width="3">
+            <path d="M735 96h160v108h142v-68h138v160h130"/>
+            <path d="M780 178h90v122h194v98h280"/>
+            <path d="M910 0v135h120v93h80v112h172"/>
+            <path d="M770 755h180V620h130V514h143v96h162"/>
+            <path d="M1000 900V774h128v-96h196V570h90"/>
+            <path d="M1370 120v120h-84v106h164"/>
+          </g>
+          <g fill="none" stroke="#FF5500" stroke-opacity=".7" stroke-width="3">
+            <path d="M1010 204h112v-68h128"/>
+            <path d="M950 755V652h142v-82h132"/>
+            <path d="M1398 120v-56h118"/>
+          </g>
+          <g fill="#FF5500">
+            <circle cx="1250" cy="136" r="5"/><circle cx="1224" cy="570" r="5"/>
+            <circle cx="1516" cy="64" r="5"/><circle cx="1092" cy="652" r="5"/>
+          </g>
+          <g transform="translate(1135 320)">
+            <rect width="330" height="250" rx="18" fill="#111217" stroke="#FFFFFF" stroke-opacity=".24" stroke-width="3"/>
+            <rect x="22" y="22" width="286" height="206" rx="10" fill="#0A0B0F" stroke="#FF5500" stroke-opacity=".46" stroke-width="2"/>
+            <path d="M52 76h56v-26h54v56h-48v52h82v-32h63v58h-75v-26h-76v44H52" fill="none" stroke="#777B87" stroke-opacity=".72" stroke-width="5"/>
+            <circle cx="162" cy="103" r="24" fill="#FF5500" fill-opacity=".18" stroke="#FF5500" stroke-opacity=".7" stroke-width="3"/>
+            <path d="M42 248v40m65-40v55m65-55v38m65-38v57m65-57v42" stroke="#8A8D98" stroke-opacity=".46" stroke-width="5"/>
+          </g>
+          <g fill="#FFFFFF" fill-opacity=".1">
+            <rect x="850" y="365" width="150" height="12" rx="6"/><rect x="850" y="392" width="92" height="8" rx="4"/>
+            <rect x="786" y="468" width="220" height="10" rx="5"/><rect x="786" y="492" width="132" height="8" rx="4"/>
+          </g>
+        </svg>
+        <svg class="clientele-tech-scene clientele-tech-scene--two" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+          <defs>
+            <linearGradient id="hero-server-base" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#0A0B0F"/>
+              <stop offset=".58" stop-color="#17181D"/>
+              <stop offset="1" stop-color="#24110D"/>
+            </linearGradient>
+            <pattern id="hero-server-lines" width="96" height="96" patternUnits="userSpaceOnUse">
+              <path d="M0 24h96M0 72h96M24 0v96M72 0v96" fill="none" stroke="#FFFFFF" stroke-opacity=".045" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="1600" height="900" fill="url(#hero-server-base)"/>
+          <rect width="1600" height="900" fill="url(#hero-server-lines)"/>
+          <g fill="none" stroke="#777B87" stroke-opacity=".36" stroke-width="3">
+            <path d="M760 148h210v122h108v-70h180v142h200"/>
+            <path d="M820 310h160v92h118v104h196v-80h156"/>
+            <path d="M720 700h215V574h150v104h204v-88h154"/>
+            <path d="M970 0v136h142v85h118v74h190"/>
+            <path d="M1100 900V782h105v-76h178V584h160"/>
+          </g>
+          <g fill="none" stroke="#FF5500" stroke-opacity=".65" stroke-width="3">
+            <path d="M970 148h118v-64h146"/>
+            <path d="M935 700V610h148v-86h174"/>
+            <path d="M1380 782h114v-86h124"/>
+          </g>
+          <g transform="translate(1120 200)">
+            <rect x="0" y="0" width="350" height="500" rx="18" fill="#0C0D11" stroke="#FFFFFF" stroke-opacity=".26" stroke-width="3"/>
+            <rect x="22" y="28" width="306" height="128" rx="10" fill="#17191F" stroke="#FF5500" stroke-opacity=".5" stroke-width="2"/>
+            <rect x="22" y="184" width="306" height="128" rx="10" fill="#14161B" stroke="#FFFFFF" stroke-opacity=".2" stroke-width="2"/>
+            <rect x="22" y="340" width="306" height="128" rx="10" fill="#17191F" stroke="#FFFFFF" stroke-opacity=".2" stroke-width="2"/>
+            <g fill="#242730">
+              <rect x="46" y="56" width="160" height="12" rx="6"/><rect x="46" y="83" width="224" height="8" rx="4"/>
+              <rect x="46" y="212" width="206" height="12" rx="6"/><rect x="46" y="239" width="170" height="8" rx="4"/>
+              <rect x="46" y="368" width="180" height="12" rx="6"/><rect x="46" y="395" width="230" height="8" rx="4"/>
+            </g>
+            <g fill="#FF5500">
+              <circle cx="288" cy="64" r="8"/><circle cx="288" cy="220" r="6"/><circle cx="288" cy="376" r="6"/>
+            </g>
+            <g stroke="#FFFFFF" stroke-opacity=".26" stroke-width="4">
+              <path d="M45 124h48m10 0h48m10 0h48m10 0h48"/>
+              <path d="M45 280h48m10 0h48m10 0h48m10 0h48"/>
+              <path d="M45 436h48m10 0h48m10 0h48m10 0h48"/>
+            </g>
+          </g>
+          <g fill="#FF5500" fill-opacity=".78">
+            <circle cx="1088" cy="84" r="4"/><circle cx="1515" cy="696" r="5"/>
+            <circle cx="1083" cy="610" r="4"/><circle cx="1494" cy="782" r="4"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+    <section class="clientele-stages-section" aria-label="Who Visioncore serves">
+      <div class="container clientele-stage-list">
+        <article class="clientele-stage">
+          <span class="clientele-stage-number" aria-hidden="true">01</span>
+          <div>
+            <h2>Individuals with an Idea &amp; Aspiring Founders</h2>
+            <p>Whether you are starting with a fresh idea or preparing to launch your very first business, Visioncore helps you shape your brand identity, validate your digital concept, and build a practical foundation ready for the market.</p>
+          </div>
+        </article>
+        <article class="clientele-stage">
+          <span class="clientele-stage-number" aria-hidden="true">02</span>
+          <div>
+            <h2>Early Stage Startups</h2>
+            <p>New ventures moving from concept to traction need speed, clarity, and dependable engineering. We deliver cohesive web platforms, custom software, and scalable digital systems that support rapid growth without unnecessary complexity.</p>
+          </div>
+        </article>
+        <article class="clientele-stage">
+          <span class="clientele-stage-number" aria-hidden="true">03</span>
+          <div>
+            <h2>Growing SMEs</h2>
+            <p>Expanding small and medium businesses outgrowing manual workflows or disconnected tools rely on Visioncore to digitize daily operations, modernize customer experiences, and strengthen online visibility for consistent revenue growth.</p>
+          </div>
+        </article>
+        <article class="clientele-stage">
+          <span class="clientele-stage-number" aria-hidden="true">04</span>
+          <div>
+            <h2>Established &amp; Scaling Enterprises</h2>
+            <p>Mature organizations looking to modernize legacy processes, integrate business systems, upgrade cloud infrastructure, and execute strategic technology initiatives partner with Visioncore for disciplined delivery and long term operational resilience.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="clientele-cta" aria-labelledby="clientele-contact-title">
+      <div class="container clientele-cta-inner">
+        <div class="clientele-cta-copy">
+          <h2 id="clientele-contact-title">Ready to move your idea or business forward?</h2>
+          <p>Whether you are starting with an idea or guiding an established organization, let us discuss the right practical technology for your goals.</p>
+        </div>
+        <div class="clientele-cta-actions">
+          <a class="clientele-button clientele-button-primary" href="contact.html">Start a Conversation</a>
+          <a class="clientele-button clientele-button-secondary" href="services.html">Explore Our Services</a>
+        </div>
+      </div>
+    </section>
+  </main>
+    <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main master-footer-main">
+        <div class="footer-brand">
+          <a class="brand brand-footer" href="index.html#top" aria-label="Visioncore Technologies home"><span class="brand-logo-frame" aria-hidden="true"><img class="brand-logo brand-logo-white" src="assets/logo.png" alt="" loading="lazy" decoding="async"></span></a>
+          <p>Digital Transformation and Technology Solutions Provider</p>
+        </div>
+        <div class="footer-column">
+          <h3>Explore</h3>
+          <a href="index.html#top">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="clientele.html">Clientele</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-column footer-newsletter">
+          <h3>Stay connected</h3>
+          <p>Subscribe for occasional updates from Visioncore.</p>
+          <form class="footer-newsletter-form" action="mailto:info@visioncoretechnologies.co.zw" method="post" enctype="text/plain">
+            <label class="visually-hidden" for="footer-newsletter-email">Email address</label>
+            <input id="footer-newsletter-email" name="email" type="email" autocomplete="email" placeholder="Your email address" required>
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+        <div class="footer-column footer-contact">
+          <h3>Let&apos;s connect</h3>
+          <a href="mailto:info@visioncoretechnologies.co.zw">info@visioncoretechnologies.co.zw</a>
+          <a href="tel:+263790551105">+263 79 055 1105</a>
+          <p>Harare, Zimbabwe</p>
+          <nav class="footer-social-links" aria-label="Social media links">
+            <a class="footer-social-link footer-social-facebook" href="https://facebook.com/Visioncoretechnologies" target="_blank" rel="noopener noreferrer" aria-label="Visioncore on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.019 4.388 11.016 10.125 11.927v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.49 0-1.956.93-1.956 1.886v2.268h3.328l-.532 3.49h-2.796V24C19.612 23.089 24 18.092 24 12.073Z"/></svg></a>
+            <a class="footer-social-link footer-social-instagram" href="https://www.instagram.com/visioncore_technologies" target="_blank" rel="noopener noreferrer" aria-label="Visioncore on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.7" cy="6.5" r="1.1"/></svg></a>
+            <a class="footer-social-link footer-social-linkedin" href="https://www.linkedin.com/company/visioncore-technologies" target="_blank" rel="noopener noreferrer" aria-label="Visioncore on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.45H4.97V9.02h2.96v9.43ZM6.45 7.73a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44Zm12 10.72h-2.96v-4.59c0-1.09-.02-2.49-1.52-2.49-1.52 0-1.75 1.19-1.75 2.41v4.67H9.26V9.02h2.84v1.29h.04c.4-.74 1.36-1.52 2.8-1.52 2.99 0 3.54 1.97 3.54 4.53v5.13Z"/></svg></a>
+            <a class="footer-social-link footer-social-tiktok" href="#" target="_blank" rel="noopener noreferrer" aria-label="Visioncore on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.32V2h-3.48v13.67a2.9 2.9 0 0 1-2.9 2.74 2.9 2.9 0 1 1 2.9-2.9c0 .22-.03.44-.08.65v-3.54a6.4 6.4 0 1 0 3.56 5.74V9.42a8.25 8.25 0 0 0 4.82 1.55V7.5c-.36 0-.72-.04-1.05-.11Z"/></svg></a>
+          </nav>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 Visioncore Technologies. All rights reserved.</span><span class="footer-position">Digital Transformation and Technology Solutions</span></div>
+    </div>
+  </footer>
+  <script src="script.min.js" defer></script>
+  <script src="navigation.js" defer></script>
+</body>
+</html>

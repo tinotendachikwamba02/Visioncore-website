@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.visioncoretechnologies.co.zw/sitemap.xml
