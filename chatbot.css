@@ -478,7 +478,7 @@ body[class] .vc-chatbot .vc-chat-composer > .vc-chat-send svg {
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 640px) {
   .vc-chat-launcher {
     right: 18px;
     bottom: calc(18px + env(safe-area-inset-bottom, 0px));
@@ -503,10 +503,47 @@ body[class] .vc-chatbot .vc-chat-composer > .vc-chat-send svg {
     border-radius: 18px;
   }
 
+  .vc-chatbot.is-mobile-open .vc-chat-window {
+    top: var(--vc-chat-mobile-top, 0px);
+    right: 0;
+    bottom: auto;
+    left: 0;
+    width: 100%;
+    height: var(--vc-chat-mobile-height, 100dvh);
+    min-height: 0;
+    max-height: var(--vc-chat-mobile-height, 100dvh);
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    transform: translateY(0);
+    transition: opacity .2s ease;
+  }
+
+  .vc-chatbot.is-mobile-open .vc-chat-launcher,
+  .vc-chatbot.is-mobile-open .vc-chat-greeting {
+    visibility: hidden;
+    pointer-events: none;
+  }
+
   .vc-chat-header {
     gap: 8px;
     min-height: 60px;
-    padding: 8px 10px;
+    padding: calc(8px + env(safe-area-inset-top, 0px)) 10px 8px;
+  }
+
+  .vc-chat-quick-replies {
+    min-width: 0;
+    flex-wrap: wrap;
+    overflow-wrap: anywhere;
+  }
+
+  .vc-chat-quick-replies button {
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .vc-chatbot.is-mobile-open .vc-chat-feed {
+    overscroll-behavior: contain;
   }
 
   .vc-chat-avatar {
@@ -527,7 +564,7 @@ body[class] .vc-chatbot .vc-chat-composer > .vc-chat-send svg {
 
   .vc-chat-composer {
     gap: 7px;
-    padding: 8px 10px;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom, 0px));
   }
 }
 

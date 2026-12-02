@@ -63,6 +63,10 @@
   const feed = root.querySelector(".vc-chat-feed");
   const composer = root.querySelector(".vc-chat-composer");
   const input = composer.querySelector("input");
+  const mobileViewportQuery = window.matchMedia("(max-width: 640px)");
+  const visualViewport = window.visualViewport;
+  let savedPageOverflow = null;
+  let mobileCloseTimer = null;
   const pageBase = /\/services\/[^/]+\.html?$/i.test(window.location.pathname) ? "../" : "";
   const siteLink = (path) => `${pageBase}${path}`;
   const externalLink = (label, href) => ({ type: "link", label, href, external: /^https?:\/\//i.test(href) });
@@ -525,21 +529,72 @@
     return null;
   };
 
+  const updateMobileViewport = () => {
+    if (!mobileViewportQuery.matches || !root.classList.contains("is-mobile-open")) return;
+    if (visualViewport) {
+      root.style.setProperty("--vc-chat-mobile-height", `${visualViewport.height}px`);
+      root.style.setProperty("--vc-chat-mobile-top", `${visualViewport.offsetTop}px`);
+    } else {
+      root.style.setProperty("--vc-chat-mobile-height", `${window.innerHeight}px`);
+      root.style.setProperty("--vc-chat-mobile-top", "0px");
+    }
+    feed.scrollTop = feed.scrollHeight;
+  };
+
   const setOpen = (open) => {
+    if (mobileCloseTimer !== null) {
+      window.clearTimeout(mobileCloseTimer);
+      mobileCloseTimer = null;
+    }
+
     launcher.setAttribute("aria-expanded", String(open));
     panel.setAttribute("aria-hidden", String(!open));
     if (open) {
+      const mobile = mobileViewportQuery.matches;
+      root.classList.toggle("is-mobile-open", mobile);
+      if (mobile) {
+        if (savedPageOverflow === null) {
+          savedPageOverflow = {
+            html: document.documentElement.style.overflow,
+            body: document.body.style.overflow
+          };
+        }
+        document.documentElement.style.overflow = "hidden";
+        document.body.style.overflow = "hidden";
+        updateMobileViewport();
+        visualViewport?.addEventListener("resize", updateMobileViewport);
+        visualViewport?.addEventListener("scroll", updateMobileViewport);
+      }
       panel.hidden = false;
       window.requestAnimationFrame(() => panel.classList.add("is-open"));
       greeting.hidden = true;
-      input.focus();
+      if (!mobile) input.focus();
     } else {
       greeting.hidden = false;
       panel.classList.remove("is-open");
+      const closingMobile = root.classList.contains("is-mobile-open");
+      input.blur();
+      visualViewport?.removeEventListener("resize", updateMobileViewport);
+      visualViewport?.removeEventListener("scroll", updateMobileViewport);
+      if (savedPageOverflow !== null) {
+        document.documentElement.style.overflow = savedPageOverflow.html;
+        document.body.style.overflow = savedPageOverflow.body;
+        savedPageOverflow = null;
+      }
       window.setTimeout(() => {
         if (!panel.classList.contains("is-open")) panel.hidden = true;
       }, 240);
-      launcher.focus();
+      if (closingMobile) {
+        mobileCloseTimer = window.setTimeout(() => {
+          root.classList.remove("is-mobile-open");
+          root.style.removeProperty("--vc-chat-mobile-height");
+          root.style.removeProperty("--vc-chat-mobile-top");
+          mobileCloseTimer = null;
+          launcher.focus();
+        }, 240);
+      } else {
+        launcher.focus();
+      }
     }
   };
 
@@ -860,6 +915,13 @@
   composer.addEventListener("submit", (event) => {
     event.preventDefault();
     sendMessage(input.value);
+  });
+  input.addEventListener("focus", () => {
+    if (!mobileViewportQuery.matches || !root.classList.contains("is-mobile-open")) return;
+    updateMobileViewport();
+    window.requestAnimationFrame(() => {
+      feed.scrollTop = feed.scrollHeight;
+    });
   });
   themeToggle.addEventListener("click", () => {
     root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
