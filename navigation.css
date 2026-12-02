@@ -206,6 +206,29 @@
   }
 }
 
+@media (min-width: 992px) {
+  .site-header .nav-service-submenu {
+    left: 0 !important;
+    right: auto !important;
+    width: min(270px, calc(100vw - 32px)) !important;
+    max-width: 280px !important;
+    padding: 8px !important;
+    transform: translateY(-7px) !important;
+  }
+
+  .site-header .nav-service-menu.is-open .nav-service-submenu {
+    transform: translateY(0) !important;
+  }
+
+  .site-header .nav-service-submenu a {
+    min-height: 34px !important;
+    padding: 6px 9px !important;
+    font-size: 11.5px !important;
+    font-weight: 500 !important;
+    line-height: 1.35 !important;
+  }
+}
+
 body[class] .site-header,
 body[class] .site-header.navbar-dark,
 body[class] .site-header.navbar-light {

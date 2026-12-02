@@ -144,9 +144,7 @@
 .services-page-button:hover,.services-hero-button:hover,.services-cta-button:hover{border-color:#fff;background:#fff;color:#000;box-shadow:none;transform:translateY(-1px)}
 .services-page .menu-toggle{transition:background-color .2s ease,color .2s ease,border-color .2s ease}
 .services-page .menu-toggle:hover{background:#fff;color:#000;border-color:#fff}
-.services-page :is(.services-hero-button,.services-cta-button,.menu-toggle,.whatsapp-float):focus-visible,.capability-card:focus-within{outline:2px solid #fff;outline-offset:3px}
-.services-page .whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:9999;background-color:#25D366!important;color:#fff!important;border:none!important}
-.services-page .whatsapp-float:hover,.services-page .whatsapp-float:focus-visible{background-color:#25D366!important;color:#fff!important}
+.services-page :is(.services-hero-button,.services-cta-button,.menu-toggle):focus-visible,.capability-card:focus-within{outline:2px solid #fff;outline-offset:3px}
 
 .services-page-cta:before{position:absolute;inset:0;z-index:-2;content:"";background:var(--lazy-bg,none) center/cover no-repeat}
 .services-page-cta:after{position:absolute;inset:0;z-index:-1;content:"";background:linear-gradient(115deg,rgba(0,0,0,.28),rgba(0,0,0,.35))}

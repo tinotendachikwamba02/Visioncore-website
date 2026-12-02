@@ -475,14 +475,11 @@ body.contact-page #contact{padding-top:140px}
 .contact-submit{margin-top:19px;min-width:174px;justify-content:center;background:#FFFFFF;color:#000000;border:1px solid #FFFFFF}
 .contact-submit:hover,.contact-submit:focus-visible{background:#000000;color:#FFFFFF}
 .form-note{margin:12px 0 0;color:rgba(255,255,255,.58);font-size:11px;line-height:1.5}
-.whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:9999;width:56px;height:56px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#25D366;color:#FFFFFF;box-shadow:0 4px 12px rgba(0,0,0,.3);transition:transform .2s ease,box-shadow .2s ease}
-.whatsapp-float svg{width:30px;height:30px;display:block}
-.whatsapp-float:hover,.whatsapp-float:focus-visible{transform:scale(1.1);box-shadow:0 7px 18px rgba(0,0,0,.32)}
-.whatsapp-float:focus-visible,.contact-social-link:focus-visible,.contact-detail:focus-visible{outline:2px solid #FFFFFF;outline-offset:3px}
+.contact-social-link:focus-visible,.contact-detail:focus-visible{outline:2px solid #FFFFFF;outline-offset:3px}
 @media(max-width:760px){.contact-heading{margin-bottom:30px}.contact-grid{grid-template-columns:1fr;gap:30px}.contact-details h3{font-size:18px}.contact-form{padding:22px}}
 @media(max-width:680px){body.contact-page #contact{padding-top:112px}}
-@media(max-width:480px){.form-fields{grid-template-columns:1fr;gap:14px}.form-fields .form-message{grid-column:auto}.contact-form{padding:18px}.whatsapp-float{right:18px;bottom:18px;width:54px;height:54px}}
-@media(prefers-reduced-motion:reduce){.whatsapp-float,.contact-social-link,.form-fields input,.form-fields select,.form-fields textarea{transition:none}}
+@media(max-width:480px){.form-fields{grid-template-columns:1fr;gap:14px}.form-fields .form-message{grid-column:auto}.contact-form{padding:18px}}
+@media(prefers-reduced-motion:reduce){.contact-social-link,.form-fields input,.form-fields select,.form-fields textarea{transition:none}}
 
 /* Section-aware fixed navigation theme */
 .site-header{position:fixed;top:0;left:0;width:100%;z-index:1000;transition:background-color .3s ease,border-color .3s ease,color .3s ease,backdrop-filter .3s ease}
@@ -624,7 +621,6 @@ body.about-page .footer-contact-link:hover span,body.services-page .footer-conta
   body.home-page .site-header.navbar-dark .nav-links.open a{color:#fff!important;border-color:rgba(255,255,255,.12)}
   body.menu-open{overflow:hidden}
   body.menu-open:before{content:"";position:fixed;inset:60px 0 0;z-index:998;background:rgba(0,0,0,.48);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
-  body.menu-open .whatsapp-float{visibility:hidden}
   .home-page .hero-inner{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;width:calc(100% - 40px);padding:0}
   .home-page .hero h1{font-size:clamp(1.85rem,7vw,2.75rem);line-height:1.15;letter-spacing:-.035em;white-space:normal}
   .about-page .about-hero-copy h1,.services-page .services-hero-copy h1{font-size:clamp(1.85rem,7vw,2.75rem);line-height:1.15;letter-spacing:-.035em}
@@ -641,12 +637,8 @@ body.about-page .footer-contact-link:hover span,body.services-page .footer-conta
   .contact-detail{min-height:44px}
   .form-fields input,.form-fields select,.form-fields textarea{min-height:44px;font-size:16px}
   .reveal{transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
-  .whatsapp-float{right:20px;bottom:20px;width:48px;height:48px}
-  .whatsapp-float svg{width:26px;height:26px}
-  .whatsapp-float:before{content:"";position:absolute;inset:-6px;border:1px solid rgba(37,211,102,.6);border-radius:50%;animation:whatsapp-pulse 2s ease-out infinite;pointer-events:none}
 }
-@keyframes whatsapp-pulse{0%{transform:scale(.88);opacity:.8}100%{transform:scale(1.35);opacity:0}}
-@media(max-width:768px) and (prefers-reduced-motion:reduce){.whatsapp-float:before{animation:none}.reveal{transform:none;opacity:1}}
+@media(max-width:768px) and (prefers-reduced-motion:reduce){.reveal{transform:none;opacity:1}}
 
 
 /* Homepage About preview: compact two-column section sized to one viewport. */
