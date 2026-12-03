@@ -564,6 +564,7 @@
         updateMobileViewport();
         visualViewport?.addEventListener("resize", updateMobileViewport);
         visualViewport?.addEventListener("scroll", updateMobileViewport);
+        window.addEventListener("resize", updateMobileViewport);
       }
       panel.hidden = false;
       window.requestAnimationFrame(() => panel.classList.add("is-open"));
@@ -576,6 +577,7 @@
       input.blur();
       visualViewport?.removeEventListener("resize", updateMobileViewport);
       visualViewport?.removeEventListener("scroll", updateMobileViewport);
+      window.removeEventListener("resize", updateMobileViewport);
       if (savedPageOverflow !== null) {
         document.documentElement.style.overflow = savedPageOverflow.html;
         document.body.style.overflow = savedPageOverflow.body;
